@@ -4,7 +4,7 @@
 
 Computer Engineer building full-stack web applications and applied AI systems.
 
-Previously, I developed production frontend features at [IKBox](https://ikbox.tr) using React and TypeScript. Currently, I focus on building end-to-end AI products, integrating deep learning models, RAG pipelines, and LLM workflows into scalable web interfaces.
+Previously, I developed production frontend features at [IKBox](https://ikbox.tr) using React. Currently, I focus on building end-to-end AI products, integrating deep learning models, RAG pipelines, and LLM workflows into scalable web interfaces.
 
 **Tech Stack**
 - **Web & Backend:** Next.js, React, TypeScript, FastAPI, PostgreSQL
