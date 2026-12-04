@@ -1,17 +1,14 @@
 # 💫 About Me
 
-# Hi 👋, I'm Tunahan
+### Hi, I'm Tunahan
 
-Computer Engineer bridging modern full-stack development with intelligent AI systems.
+Computer Engineering graduate (`NKÜ '26`) building production-ready web interfaces and practical AI backends.
 
-- 💻 **Full-Stack:** Specialized in modern, responsive web applications using **Next.js**, **React**, and **FastAPI** with production-ready architecture.
-- 🧠 **Applied AI:** Actively engineering AI pipelines with **PyTorch**, **Machine Learning**, **Advanced RAG**, and **LLM Agents**.
-- 🎯 **Mission:** Bridging the gap between high-performance web products and real-world AI capabilities.
-- 🛠️ **Philosophy:** Clean code, modular design, and measurable impact.
-
-> *“Building clean, scalable, and intelligent web experiences.”*
-
----
+- **Frontend & API:** Next.js 15, React, TypeScript, Tailwind CSS, FastAPI, PostgreSQL
+- **Machine Learning & AI:** PyTorch, Deep Learning, LLM Integration, RAG, LangGraph
+- **Recent Builds:** 
+  - **RMBG Studio** — Serverless AI background removal app (`PyTorch/ONNX`, `FastAPI`, `Next.js`, `Modal`)
+  - **CareerAI** — AI-driven CV analyzer and technical interview simulator (`Next.js`, `Gemini API`, `PostgreSQL`)
 
 ## 🌐 Socials
 
