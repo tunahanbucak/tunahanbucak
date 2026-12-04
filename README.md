@@ -11,6 +11,7 @@ Previously, I developed production frontend features at [IKBox](https://ikbox.tr
 - **AI & ML:** PyTorch, Scikit-learn, Hugging Face / ONNX, LangChain, ChromaDB
 - **Deployment & Tools:** Vercel, Render, Modal, Git
 
+---
 
 ## 🌐 Socials
 
