@@ -2,16 +2,15 @@
 
 ### Hi, I'm Tunahan
 
-**Computer Engineer** building full-stack web applications and applied AI systems.
+Computer Engineer building full-stack web applications and applied AI systems.
 
-Previously, I developed production frontend features at **IKBox** using React and TypeScript. Currently, I focus on building end-to-end AI products, integrating deep learning models, RAG pipelines, and LLM workflows into scalable web interfaces.
+Previously, I developed production frontend features at [IKBox](https://ikbox.tr) using React and TypeScript. Currently, I focus on building end-to-end AI products, integrating deep learning models, RAG pipelines, and LLM workflows into scalable web interfaces.
 
 **Tech Stack**
 - **Web & Backend:** Next.js, React, TypeScript, FastAPI, PostgreSQL
 - **AI & ML:** PyTorch, Scikit-learn, Hugging Face / ONNX, LangChain, ChromaDB
 - **Deployment & Tools:** Vercel, Render, Modal, Git
 
-Open to Full-Stack AI Engineering roles and collaborations.
 
 ## 🌐 Socials
 
